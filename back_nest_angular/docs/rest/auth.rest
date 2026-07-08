@@ -1,0 +1,14 @@
+
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+  "cedula": "1234567890",
+  "correo": "admin@gmail.com",
+  "password": "123456789012"
+}
+
+
+### users 
+GET http://localhost:3000/auth
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImFkbWluQGdtYWlsLmNvbSIsImlkIjoxLCJpYXQiOjE3ODI2MTAxNTgsImV4cCI6MTc4MjYxMzc1OH0.aW-KFEgC5wPKN86DNzm1LwalURCtVHbLv9lF8bO6lRI
